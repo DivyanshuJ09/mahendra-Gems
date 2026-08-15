@@ -1,0 +1,15 @@
+
+> dev
+> vite dev
+
+error when starting dev server:
+Error: Could not resolve entry for router entry: router in /home/divyanshu/Documents/mahendra Gems/src
+    at resolveEntry (file:///home/divyanshu/Documents/mahendra%20Gems/node_modules/@tanstack/start-plugin-core/dist/esm/resolve-entries.js:30:45)
+    at resolveStartEntryPlan (file:///home/divyanshu/Documents/mahendra%20Gems/node_modules/@tanstack/start-plugin-core/dist/esm/planning.js:63:25)
+    at getResolvedEntryPlan (file:///home/divyanshu/Documents/mahendra%20Gems/node_modules/@tanstack/start-plugin-core/dist/esm/config-context.js:33:28)
+    at getConfig (file:///home/divyanshu/Documents/mahendra%20Gems/node_modules/@tanstack/start-plugin-core/dist/esm/config-context.js:47:3)
+    at BasicMinimalPluginContext.config (file:///home/divyanshu/Documents/mahendra%20Gems/node_modules/@tanstack/start-plugin-core/dist/esm/vite/plugin.js:55:29)
+    at runConfigHook (file:///home/divyanshu/Documents/mahendra%20Gems/node_modules/vite/dist/node/chunks/node.js:37094:42)
+    at async resolveConfig (file:///home/divyanshu/Documents/mahendra%20Gems/node_modules/vite/dist/node/chunks/node.js:36513:11)
+    at async _createServer (file:///home/divyanshu/Documents/mahendra%20Gems/node_modules/vite/dist/node/chunks/node.js:26319:65)
+    at async CAC.<anonymous> (file:///home/divyanshu/Documents/mahendra%20Gems/node_modules/vite/dist/node/cli.js:708:18)
